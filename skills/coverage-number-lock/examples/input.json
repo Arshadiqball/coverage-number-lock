@@ -1,0 +1,5 @@
+{
+  "spec": "report line coverage 80",
+  "anchor": "line coverage",
+  "draft": "The line coverage is 80."
+}
